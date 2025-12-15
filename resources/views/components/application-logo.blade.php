@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo-kita.png') }}" alt="Logo Kita" {{ $attributes }} >
